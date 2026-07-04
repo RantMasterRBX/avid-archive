@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Archivarium OS</title>
+<title>Avid Archive</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&family=Ubuntu+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -286,7 +286,7 @@
 
 <div id="topbar">
   <div class="tb-left">
-    <div class="brand"><span class="dot"></span> Archivarium</div>
+    <div class="brand"><span class="dot"></span> Avid Archive</div>
   </div>
   <div class="tb-center" id="clock">--:--</div>
   <div class="tb-right">
@@ -301,10 +301,10 @@
 <div id="desktop">
 
   <div id="dock">
-    <div class="dock-icon ic-home" data-win="home" onclick="openWin('home')">🏠<span class="tip">Home</span></div>
-    <div class="dock-icon ic-about" data-win="about" onclick="openWin('about')">ℹ<span class="tip">About</span></div>
-    <div class="dock-icon ic-archive" data-win="archive" onclick="openWin('archive')">🗄<span class="tip">Archive</span></div>
-    <div class="dock-icon ic-credits" data-win="credits" onclick="openWin('credits')">✎<span class="tip">Credits</span></div>
+    <div class="dock-icon ic-home" data-win="home" onclick="openWin('home')">Welcome<span class="tip">Welcome</span></div>
+    <div class="dock-icon ic-about" data-win="about" onclick="openWin('about')">About this computer<span class="tip">About this computer</span></div>
+    <div class="dock-icon ic-archive" data-win="archive" onclick="openWin('archive')">Archive<span class="tip">Archive</span></div>
+    <div class="dock-icon ic-credits" data-win="credits" onclick="openWin('credits')">Credits<span class="tip">Credits</span></div>
     <div class="dock-sep"></div>
     <div class="dock-icon" onclick="toggleAppGrid()" style="background:rgba(255,255,255,0.08); color:#f4eef1;">⊞<span class="tip">Show Applications</span></div>
   </div>
@@ -317,11 +317,11 @@
         <span class="t-min" onclick="minWin('home')"></span>
         <span class="t-max" onclick="maxWin('home')"></span>
       </div>
-      <div class="win-title">home — Archivarium Files</div>
+      <div class="win-title">Welcome — Avid Archive Files</div>
     </div>
     <div class="win-body">
       <div class="home-hero">
-        <h1>Welcome to Archivarium</h1>
+        <h1>Welcome to Avid Archive</h1>
         <p>A living archive of pages, files, and moments the web almost forgot. Browse what's been preserved so far.</p>
         <div class="search-row">
           <input type="text" placeholder="Search the archive… e.g. 'geocities 1998'">
@@ -355,7 +355,7 @@
       <div style="flex:1; display:flex; flex-direction:column;">
         <div class="about-prose">
           <p class="kicker">About the project</p>
-          <h1 class="page-title">Why Archivarium exists</h1>
+          <h1 class="page-title">Why does the Avid Archive exists</h1>
           <p class="lede">Web pages disappear quietly. Links rot, servers get switched off, and whole communities of design and writing vanish without a trace. Archivarium is a small effort to keep copies of pages worth remembering, before they're gone for good.</p>
           <ul>
             <li>Snapshots are captured on a rolling schedule and stored as static copies.</li>
@@ -406,9 +406,7 @@ a small, ongoing, volunteer-run archive
     <div class="win-body">
       <div class="pkg-list">
         <div class="pkg-row head"><div>package/role</div><div>version</div><div>status</div></div>
-        <div class="pkg-row"><div><span class="pkg-name">j.rivera</span> — lead archivist</div><div>since 2021</div><div><span class="pkg-tag">active</span></div></div>
-        <div class="pkg-row"><div><span class="pkg-name">m.okafor</span> — crawler engineer</div><div>since 2022</div><div><span class="pkg-tag">active</span></div></div>
-        <div class="pkg-row"><div><span class="pkg-name">s.lindqvist</span> — design & UI</div><div>since 2023</div><div><span class="pkg-tag">active</span></div></div>
+        <div class="pkg-row"><div><span class="pkg-name">k.dwagon</span> — lead archivist and creator</div><div>since 2026</div><div><span class="pkg-tag">active</span></div></div>
         <div class="pkg-row"><div><span class="pkg-name">open-source contributors</span></div><div>various</div><div><span class="pkg-tag">active</span></div></div>
         <div class="pkg-row"><div><span class="pkg-name">Wayback-adjacent tooling</span> — inspiration</div><div>—</div><div><span class="pkg-tag">thanks</span></div></div>
         <div class="pkg-row"><div><span class="pkg-name">you</span> — for visiting</div><div>today</div><div><span class="pkg-tag">active</span></div></div>
@@ -434,7 +432,7 @@ a small, ongoing, volunteer-run archive
   /* ---------- BACKGROUND IMAGE ---------- */
   /* Change this to swap the wallpaper permanently. Any image URL or local
      path works (e.g. "wallpaper.jpg" if you keep the file next to this one). */
-  const WALLPAPER_URL = "https://images.unsplash.com/photo-1516116216624-53e697fedbea?auto=format&fit=crop&w=1920&q=80";
+  const WALLPAPER_URL = "background.png";
 
   function setWallpaper(url){
     document.getElementById('wallpaper').style.backgroundImage = url ? `url("${url}")` : 'none';
